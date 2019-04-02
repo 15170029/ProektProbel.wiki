@@ -40,6 +40,7 @@ int i,k;
 * Рус [mailto:masikc09@yandex.ru]
 * Алм [mailto:almazkhannanov@yandex.ru]
 * Иржан [mailto:vstavai@na_rabotu.pora]
+* Зачеет [mailto:piterka@.ru]
 ==Порядок выполнения работы программой==
 # Ввод текста в окно программы
 # Программа обрабатывает текст
