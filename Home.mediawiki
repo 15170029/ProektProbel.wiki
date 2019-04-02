@@ -37,8 +37,8 @@ int i,k;
 * Арс  [mailto:arsars97@mail.ru]
 * Леха [mailto:aleksei.domrachev@mail.ru]
 * Арт [mailto:artur102430@gmail.ru]
-* Рус [mailto:masikc09@yandex.ru]
-* АлмАЗ ГОСПОДИН [mailto:almazkhannanov@yandex.ru]
+* РусСКИЕ НЕ СДАЮТСЯ!!!! [mailto:masikc09@yandex.ru]
+* Алм [mailto:almazkhannanov@yandex.ru]
 ==Порядок выполнения работы программой==
 # Ввод текста в окно программы
 # Программа обрабатывает текст
