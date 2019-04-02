@@ -37,7 +37,7 @@ int i,k;
 * Арс  [mailto:arsars97@mail.ru]
 * Леха [mailto:aleksei.domrachev@mail.ru]
 * Арт [mailto:artur102430@gmail.ru]
-* Рус [mailto:masikc09@yandex.ru]
+* Рустам (лидер проекта) [mailto:masikc09@yandex.ru]
 * Алм [mailto:almazkhannanov@yandex.ru]
 * Иржан [mailto:vstavai@na_rabotu.pora]
 * Зачеет [mailto:piterka@.ru]
